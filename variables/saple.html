@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Syed Aun Raza</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f4f4f4; color: #333; }
+        .container { width: 210mm; min-height: 297mm; background: white; margin: 20px auto; display: flex; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        
+        /* Left Sidebar */
+        .left-side { background-color: #2c3e50; color: white; width: 35%; padding: 30px 20px; text-align: left; }
+        .profile-img { width: 150px; height: 150px; background-color: #ddd; border-radius: 50%; margin: 0 auto 20px; display: block; object-fit: cover; border: 4px solid #fff; }
+        .left-side h3 { border-bottom: 2px solid #1abc9c; padding-bottom: 10px; margin-top: 30px; text-transform: uppercase; font-size: 16px; letter-spacing: 1px; }
+        .contact-info p { margin: 10px 0; font-size: 14px; display: flex; align-items: center; }
+        .icon { margin-right: 10px; font-weight: bold; color: #1abc9c; }
+        .skills-list { list-style: none; padding: 0; }
+        .skills-list li { background: #34495e; margin-bottom: 8px; padding: 8px; border-radius: 4px; font-size: 13px; }
+
+        /* Right Content */
+        .right-side { width: 65%; padding: 40px; }
+        .header { margin-bottom: 40px; }
+        .header h1 { margin: 0; font-size: 36px; color: #2c3e50; text-transform: uppercase; }
+        .header h2 { margin: 5px 0 0; font-size: 18px; color: #1abc9c; font-weight: normal; }
+        .section { margin-bottom: 30px; }
+        .section-title { font-size: 20px; color: #2c3e50; border-bottom: 2px solid #eee; padding-bottom: 10px; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 1px; font-weight: bold; }
+        .job-title { font-weight: bold; font-size: 16px; color: #2c3e50; }
+        .company { font-style: italic; color: #7f8c8d; margin-bottom: 10px; display: block; }
+        .date { float: right; font-size: 12px; color: #999; font-weight: bold; }
+        .description ul { margin-top: 5px; padding-left: 20px; }
+        .description li { margin-bottom: 5px; color: #555; }
+
+        /* Print Settings */
+        @media print {
+            body { background: none; -webkit-print-color-adjust: exact; }
+            .container { margin: 0; box-shadow: none; width: 100%; height: 100%; }
+        }
+    </style>
+    </head>
+<body>
+
+<div class="container">
+    <div class="left-side">
+        <div style="text-align:center; margin-bottom:20px; font-size: 12px; color:#ccc;">
+            <!-- (Paste Photo Here) -->
+        </div>
+
+        <h3>Contact</h3>
+        <div class="contact-info">
+            <p><span class="icon">📍</span> Bahria Town, Lahore, Pakistan</p>
+            <p><span class="icon">📞</span> +92 320 9683597</p>
+            <p><span class="icon">✉️</span> syedaunshamsi@gmail.com</p>
+        </div>
+
+        <h3>Skills</h3>
+        <ul class="skills-list">
+            <li>Python Programming</li>
+            <li>HTML5 & CSS3</li>
+            <li>Microsoft Word & Office</li>
+            <li>Sales & Marketing</li>
+            <li>Teamwork</li>
+        </ul>
+
+        <h3>Languages</h3>
+        <ul class="skills-list">
+            <li>Urdu (Native)</li>
+            <li>English (Fluent)</li>
+        </ul>
+    </div>
+
+    <div class="right-side">
+        <div class="header">
+            <h1>Syed Aun Raza</h1>
+            <h2>Sales Assistant & IT Student</h2>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Profile</div>
+            <p style="color:#555; line-height: 1.6;">
+                Dedicated and ambitious student with practical experience in sales and a strong passion for Web Technologies and Programming. Proven ability to work in teams and handle customer relations effectively.
+            </p>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Work Experience</div>
+            
+            <div style="margin-bottom: 20px;">
+                <span class="date">June 2024 - Oct 2024</span> <div class="job-title">Sales Assistant</div>
+                <span class="company">Skyland Consultancy | Bahria Town,Lahore</span>
+                <div class="description">
+                    <ul>
+                        <li>Assisted customers with product inquiries and services.</li>
+                        <li>Worked as a team player to meet daily targets.</li>
+                        <li>Managed documentation using Microsoft Office tools.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="section">
+            <div class="section-title">Education</div>
+            
+            <div>
+                <span class="date">Current</span>
+                <div class="job-title">HSSC (Intermediate)</div>
+                <span class="company">Punjab Group of Colleges</span>
+                <div class="description">
+                    <ul>
+                        <li>Focus: Computer Science / General Science</li>
+                        <li>EQF Level: 4</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

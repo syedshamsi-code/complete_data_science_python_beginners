@@ -1,0 +1,56 @@
+# Welcome to GitHub Desktop!
+
+This is your README. READMEs are where you can communicate what your project is and how to use it.
+
+Write your name on line 6, save it, and then head back to GitHub Desktop.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Color Changer</title>
+  <style>
+    body {
+      text-align: center;
+      margin-top: 100px;
+      font-family: sans-serif;
+      transition: background-color 0.5s;
+    }
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: black;
+      color: white;
+    }
+    button:hover {
+      background: gray;
+    }
+  </style>
+</head>
+<body>
+  <h1>Click to Change Background 🎨</h1>
+  <button onclick="changeColor()">Change Color</button>
+
+  <script>
+    function changeColor() {
+      const colors = ["red", "blue", "green", "purple", "orange", "pink", "yellow" ,"aqua"];
+      const random = Math.floor(Math.random() * colors.length);
+      document.body.style.backgroundColor = colors[random];
+    }
+  </script>
+</body>
+</html>
+
+    
+</body>
+</html>

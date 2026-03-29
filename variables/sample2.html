@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Syed Aun Raza – Professional CV</title>
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #eaeaea;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    color: #2c3e50;
+}
+
+.cv {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    background: #fff;
+    display: grid;
+    grid-template-columns: 35% 65%;
+    box-shadow: 0 10px 25px rgba(0,0,0,.15);
+}
+
+/* LEFT PANEL */
+.left {
+    background: linear-gradient(180deg, #1f2d3d, #2c3e50);
+    color: #ecf0f1;
+    padding: 40px 25px;
+}
+
+.photo {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    background: #ccc;
+    margin: 0 auto 25px;
+    border: 4px solid #fff;
+}
+
+.left h3 {
+    font-size: 15px;
+    margin-top: 35px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #1abc9c;
+    padding-bottom: 8px;
+}
+
+.contact p {
+    font-size: 13px;
+    margin: 12px 0;
+    display: flex;
+    align-items: center;
+}
+
+.contact i {
+    width: 22px;
+    color: #1abc9c;
+}
+
+.skills li, .languages li {
+    list-style: none;
+    background: rgba(255,255,255,.08);
+    padding: 8px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+/* RIGHT PANEL */
+.right {
+    padding: 50px;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 36px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.header h2 {
+    margin-top: 6px;
+    font-size: 18px;
+    color: #1abc9c;
+    font-weight: 500;
+}
+
+.section {
+    margin-top: 35px;
+}
+
+.section-title {
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+}
+
+.job {
+    margin-bottom: 25px;
+}
+
+.job-title {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.company {
+    font-style: italic;
+    color: #7f8c8d;
+}
+
+.date {
+    float: right;
+    font-size: 12px;
+    color: #999;
+}
+
+.job ul {
+    padding-left: 18px;
+    margin-top: 8px;
+}
+
+.job li {
+    margin-bottom: 6px;
+    color: #555;
+}
+
+/* PRINT */
+@media print {
+    body { background: none; }
+    .cv { box-shadow: none; margin: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+<!-- LEFT -->
+<div class="left">
+    <div class="photo"></div>
+
+    <h3>Contact</h3>
+    <div class="contact">
+        <p><i class="fas fa-location-dot"></i> Lahore, Pakistan</p>
+        <p><i class="fas fa-phone"></i> +92 300 XXXXXXX</p>
+        <p><i class="fas fa-envelope"></i> email@example.com</p>
+    </div>
+
+    <h3>Skills</h3>
+    <ul class="skills">
+        <li>Python Programming</li>
+        <li>HTML5 & CSS3</li>
+        <li>Microsoft Office</li>
+        <li>Sales & Customer Handling</li>
+        <li>Team Collaboration</li>
+    </ul>
+
+    <h3>Languages</h3>
+    <ul class="languages">
+        <li>Urdu – Native</li>
+        <li>English – Fluent</li>
+    </ul>
+</div>
+
+<!-- RIGHT -->
+<div class="right">
+    <div class="header">
+        <h1>Syed Aun Raza</h1>
+        <h2>Sales Assistant | IT Student</h2>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Profile</div>
+        <p>
+            Motivated and detail-oriented student with hands-on experience in sales and a strong interest in web technologies and programming. Known for teamwork, professionalism, and adaptability in fast-paced environments.
+        </p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Work Experience</div>
+
+        <div class="job">
+            <span class="date">Jun 2024 – Oct 2024</span>
+            <div class="job-title">Sales Assistant</div>
+            <div class="company">Skyland Consultancy – Lahore</div>
+            <ul>
+                <li>Handled customer inquiries and assisted with service solutions</li>
+                <li>Worked collaboratively to meet daily sales targets</li>
+                <li>Maintained records and reports using MS Office</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Education</div>
+
+        <div class="job">
+            <span class="date">Current</span>
+            <div class="job-title">Higher Secondary School Certificate (HSSC)</div>
+            <div class="company">Punjab Group of Colleges</div>
+            <ul>
+                <li>Field: Computer / General Science</li>
+                <li>EQF Level: 4</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+</div>
+
+</body>
+</html>
